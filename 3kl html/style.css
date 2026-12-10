@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --morski: #006F77;
+    --piaskowy: #D4A373;
+    --piaskowy2: #b88659;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--morski);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background-color: #ffffff;
+    position: fixed;
+    width: 100%;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    font-family: 'Life Savers', cursive;
+    font-weight: 700;
+    color: var(--morski);
+    font-size: 70px;
+    flex: 1;
+}
+
+header img {
+    height: 50px;
+    width: auto;
+    display: block;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex: 1;
+    justify-content: flex-end;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--morski);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--piaskowy);
+}
+
+nav a.rezerwacja {
+    background-color: var(--piaskowy);
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 20px;
+    transition: background-color 0.3s ease;
+}
+
+nav a.rezerwacja:hover {
+    background-color: var(--piaskowy2);
+    color: #ffffff;
+}

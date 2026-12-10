@@ -1,0 +1,96 @@
+body{
+    background-color: aquamarine;
+    margin: 0;
+    font-family:"Alex Brush" ;
+}
+header{
+    background-color: chocolate;
+    padding: 69px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1{
+    margin: 0;
+    font-size: 67px;
+    color: chartreuse;
+
+}
+
+h2{
+  background-color: aliceblue;
+}
+
+p{
+    width: 50%;
+    background-color: aliceblue;
+}
+
+nav{
+    background-color: chartreuse;
+    width: 30%;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+}
+
+li{
+    font-size: 20px;
+}
+
+div{
+    background-image: url("https://pliki.portalspozywczy.pl/i/20/42/78/204278_r0_940.jpg");
+    height: 50vh;
+    /*background-repeat: no-repeat;*/
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+    background-color: blue;
+    font-size: 69px;
+    padding: 10px 40px;
+    border-radius: 15px;
+    font-weight: 6767;
+}
+
+a:hover{
+    background-color: blueviolet;
+    color: aqua;
+    transition: all 2s;
+    transform: scale(6) rotate(360deg);
+}
+
+main{
+    background-color: aliceblue;
+    width: 90%;
+    margin: auto;
+}
+
+section{
+    background-color: gold;
+    margin: 20px;
+    padding: 20px;
+    display: flex;
+}
+
+.red{
+    background-color: crimson;
+}
+
+.blue{
+    background-color: aqua;
+}
+
+img{
+    width: 50%;
+}
